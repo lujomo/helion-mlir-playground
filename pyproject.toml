@@ -1,0 +1,5 @@
+[project]
+name = "helion-mlir-playground"
+version = "0.0.1"
+requires-python = ">=3.11"
+
