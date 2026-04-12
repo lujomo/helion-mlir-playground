@@ -17,8 +17,8 @@ traced = fx.symbolic_trace(module)
 print("FX Graph:")
 print(traced.graph)
 
-# Translate FX → Helion MLIR
-helion_module = translate_fx_to_helion(traced.graph)
+# Translate FX → Helion MLIR (pass example_inputs for dynamic shape inference)
+helion_module = translate_fx_to_helion(traced, example_inputs=[x, y])
 print("\nHelion MLIR:")
 print(helion_module)
 

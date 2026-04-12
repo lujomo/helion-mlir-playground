@@ -6,3 +6,5 @@ env.sh
 build/
 dist/
 *.egg-info/
+.claude/
+.DS_Store
